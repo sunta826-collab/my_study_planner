@@ -1,17 +1,29 @@
-# study_planner_new
+# My Study Planner
 
-A new Flutter project.
+## Group Number: 18
 
-## Getting Started
+## Group Members
 
-This project is a starting point for a Flutter application.
+1. 25915/2024
+2. 25909/2024
+3. 25760/2024
+4. 27510/2024
+5. 25932/2024
 
-A few resources to get you started if this is your first Flutter project:
+## Project Phases
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Phase 1: Static Screen — Completed
+- Phase 2: Working List — Completed
+- Phase 3: Statistics — Completed
+- Phase 4: Second Screen — Completed
+- Phase 5: SQLite Database — Completed
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Description
+
+My Study Planner is a simple Flutter application that helps students organize their study goals, manage subjects, and track study hours.
+
+## Technologies Used
+
+- Flutter
+- Dart
+- SQLite
