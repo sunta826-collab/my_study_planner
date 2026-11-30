@@ -48,14 +48,9 @@ class _HomeScreenState extends State<HomeScreen> {
     });
   }
 
-  // LOGIC
-  int get totalHours {
-    int total = 0;
-    for (var goal in goals) {
-      total += goal['hours'] as int;
-    }
-    return total;
-  }
+ // LOGIC
+int get totalHours =>
+    goals.fold(0, (sum, goal) => sum + (goal['hours'] as int));
 
   int get completedCount =>
       goals.where((goal) => goal['done'] == true).length;
